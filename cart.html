@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body onload="loadCart()">
+
+<header>
+<nav>
+
+  <div class="logo-container">
+    <img src="images/Logo.png" alt="Book Haven Bookstore Logo" class="logo">
+    <strong>Book Haven Bookstore</strong>
+  </div>
+
+
+  <div class="hamburger" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About Us</a>
+    <a href="mission.html">Mission</a>
+    <a href="cart.html">Cart</a>
+  </div>
+</nav>
+</header>
+
+<section class="container">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <br>
+  <button onclick="checkout()">Checkout</button>
+  <button onclick="clearCart()">Clear Cart</button>
+</section>
+
+<footer>
+  <div class="footer-grid">
+
+
+    <div>
+    <h4>Follow Us!</h4>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank" class="social-link">
+        <img src="images/facebook.png" alt="Facebook" class="social-icon">
+      </a>
+      <a href="https://instagram.com" target="_blank" class="social-link">
+        <img src="images/instagram.png" alt="Instagram" class="social-icon">
+      </a>
+      <a href="https://twitter.com" target="_blank" class="social-link">
+        <img src="images/twitter.png" alt="Twitter" class="social-icon">
+      </a>
+      <a href="https://youtube.com" target="_blank" class="social-link">
+        <img src="images/youtube.png" alt="YouTube" class="social-icon">
+      </a>
+    </div>
+  </div>
+
+
+
+
+    <div class="business-hours">
+      <h4>Business Hours</h4>
+      <p>
+        Monday - Friday: 9 A.M. - 8 P.M.<br>
+        Saturday: 10 A.M. - 6 P.M.<br>
+        Sunday: 11 A.M. - 5 P.M.
+      </p>
+    </div>
+
+
+    <div class="subscribe">
+      <h4>Subscribe to Our Newsletter</h4>
+      <input type="email" id="email" placeholder="Email Address">
+      <br>
+      <button id="subscribe-btn">Subscribe</button>
+      <div id="success-message" style="display:none; color: #FFF7EE; margin-top: 10px;">Successfully subscribed!
+      </div>
+
+  </div>
+</footer>
+
+
+</body>
+</html>

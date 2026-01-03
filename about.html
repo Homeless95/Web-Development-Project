@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About Us</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+<nav>
+
+  <div class="logo-container">
+    <img src="images/Logo.png" alt="Book Haven Bookstore Logo" class="logo">
+    <strong>Book Haven Bookstore</strong>
+  </div>
+
+
+  <div class="hamburger" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About Us</a>
+    <a href="mission.html">Mission</a>
+    <a href="cart.html">Cart</a>
+  </div>
+</nav>
+</header>
+
+<section class="container">
+  <h2>About Us</h2>
+  <p style="margin-bottom: 30px;">Nestled in the heart of our community, Book Haven Bookstore has long been a cherished gathering place for readers of all kinds. For years, our shelves have been filled with stories waiting to be discovered. From the latest bestsellers to beloved classics, inspiring magazines, beautiful journals, and all the office supplies that fuel creativity and productivity. We've always believed that a bookstore is more than just a place to buy books; it's a space where ideas flourish, conversations spark, and friendships are formed over shared passions.</p>
+  
+  <p style="margin-bottom: 30px;">Now, we're excited to bring that same welcoming spirit beyond our four walls and into the digital world. Our new online presence is designed to be an extension of everything you love about our physical store: a friendly, easy to navigate space where you can explore our carefully curated collection, learn about upcoming titles, and connect with fellow book lovers. Whether you're searching for a gripping novel, a thoughtful gift, school essentials, or that perfect journal to capture your thoughts, we're here to help you find exactly what you're looking for.</p>
+    
+ 
+
+  <h3>Contact Us</h3>
+  <form id="contact-form" onsubmit="submitContactForm(event)">
+    <input id="contact-name" placeholder="Name" required><br><br>
+    <input id="contact-email" placeholder="Email" type="email" required><br><br>
+    <input id="contact-phone" placeholder="Phone"><br><br>
+    <textarea id="contact-comments" placeholder="Comments"></textarea><br><br>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-grid">
+
+
+    <div>
+    <h4>Follow Us!</h4>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank" class="social-link">
+        <img src="images/facebook.png" alt="Facebook" class="social-icon">
+      </a>
+      <a href="https://instagram.com" target="_blank" class="social-link">
+        <img src="images/instagram.png" alt="Instagram" class="social-icon">
+      </a>
+      <a href="https://twitter.com" target="_blank" class="social-link">
+        <img src="images/twitter.png" alt="Twitter" class="social-icon">
+      </a>
+      <a href="https://youtube.com" target="_blank" class="social-link">
+        <img src="images/youtube.png" alt="YouTube" class="social-icon">
+      </a>
+    </div>
+  </div>
+
+
+
+    <div class="business-hours">
+      <h4>Business Hours</h4>
+      <p>
+        Monday - Friday: 9 A.M. - 8 P.M.<br>
+        Saturday: 10 A.M. - 6 P.M.<br>
+        Sunday: 11 A.M. - 5 P.M.
+      </p>
+    </div>
+
+
+    <div class="subscribe">
+      <h4>Subscribe to Our Newsletter</h4>
+      <input type="email" id="email" placeholder="Email Address">
+      <br>
+      <button id="subscribe-btn">Subscribe</button>
+      <div id="success-message" style="display:none; color: #FFF7EE; margin-top: 10px;">Successfully subscribed!
+      </div>
+
+  </div>
+</footer>
+
+
+</body>
+</html>
